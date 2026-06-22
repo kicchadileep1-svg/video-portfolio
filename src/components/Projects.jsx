@@ -1,6 +1,6 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import projectVideo from '../assets/hero video/Developer_introduces_self_and_sk…_202606051918.mp4';
+import projectVideo from '../assets/hero video/portfolio_video.mp4';
 
 const CustomVideoPlayer = ({ src, onClose }) => {
   const videoRef = useRef(null);
